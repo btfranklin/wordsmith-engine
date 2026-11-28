@@ -1,5 +1,9 @@
 extends RefCounted
 
+const Core = preload("core.gd")
+const Names = preload("names.gd")
+const Words = preload("words.gd")
+
 const Album = preload("generators/album.gd")
 const AlbumTitle = Album.AlbumTitle
 
@@ -43,3 +47,14 @@ const CompoundLandmarkName = PlacesOrganizations.CompoundLandmarkName
 const TavernName = PlacesOrganizations.TavernName
 const LandmarkName = PlacesOrganizations.LandmarkName
 const OrganizationName = PlacesOrganizations.OrganizationName
+
+const RomanPlaces = preload("generators/roman_places.gd")
+const RomanRegionName = RomanPlaces.RomanRegionName
+const RomanTownName = RomanPlaces.RomanTownName
+
+
+class GladiatorName extends Core.Component:
+	var _name := Core.join([Names.RomanEraName.new(), "the", Words.GladiatorEpithet.new()], " ")
+
+	func render(rng) -> String:
+		return _name.render(rng)

@@ -31,6 +31,7 @@ export {
   FestivalName,
   FictionalElementName,
   FictionalMineralName,
+  GladiatorName,
   HeraldicSymbol,
   HighConceptMovieTitle,
   LandmarkName,
@@ -39,6 +40,8 @@ export {
   NauticalShipName,
   OperationName,
   OrganizationName,
+  RomanRegionName,
+  RomanTownName,
   SimpleLiteraryTitle,
   SimpleMovieTitle,
   SpellName,
@@ -64,6 +67,7 @@ export {
   GivenName,
   GivenNameCulture,
   PersonName,
+  RomanEraName,
   Surname,
 } from "./names.js";
 export type { Seed } from "./random.js";
@@ -84,6 +88,7 @@ export {
   ChemicalCompoundName,
   CreatureType,
   Determiner,
+  GladiatorEpithet,
   GuildTrade,
   Habitat,
   IndustrialTrade,

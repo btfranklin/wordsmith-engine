@@ -6,13 +6,15 @@ from dataclasses import dataclass
 import random
 from typing import ClassVar, Literal
 
-from wordsmith.core.base import Component
+from wordsmith.core import Component, one_of, text, weighted_one_of
+from wordsmith.core.components import ComponentLike
 from wordsmith.util import load_json
 
 _PLACE_PARTS: dict[str, list[str]] = load_json("Place and Organization Parts.json")
 _BUSINESS_PARTS: dict[str, list[str]] = load_json("Business Name Parts.json")
 _CELESTIAL_PARTS: dict[str, list[str]] = load_json("Celestial Name Parts.json")
 _CREATURE_PARTS: dict[str, list[str]] = load_json("Creature Name Parts.json")
+_GLADIATOR_PARTS: dict[str, list[str]] = load_json("Gladiator Epithet Parts.json")
 
 
 class _OptionPart(Component):
@@ -167,6 +169,46 @@ class Season(_OptionPart):
     """Random season used in festival names."""
 
     _options: ClassVar[list[str]] = load_json("Seasons.json")
+
+
+def _epithet_part(key: str) -> Component:
+    return one_of(*_GLADIATOR_PARTS[key])
+
+
+def _epithet_phrase(*parts: ComponentLike) -> Component:
+    return text(*parts, sep=" ")
+
+
+@dataclass(frozen=True)
+class GladiatorEpithet(Component):
+    """Generate a title-cased epithet for a gladiator."""
+
+    _epithet: ClassVar[Component] = weighted_one_of(
+        (2, _epithet_phrase(_epithet_part("temper"), _epithet_part("animal"))),
+        (1, _epithet_phrase(_epithet_part("prize"), _epithet_part("taker"))),
+        (2, _epithet_phrase(_epithet_part("standing"), "of the",
+                            _epithet_part("audience"))),
+        (2, _epithet_phrase(_epithet_part("order"), "to", _epithet_part("deed"))),
+        (2, _epithet_phrase("one who", _epithet_part("wagerVerb"),
+                            _epithet_part("stake"))),
+        (2, _epithet_phrase(_epithet_part("emblem"), "of the",
+                            _epithet_part("place"))),
+        (2, text(_epithet_part("material"), _epithet_part("body"))),
+        (2, _epithet_phrase(_epithet_part("patron"), _epithet_part("reputation"))),
+        (2, _epithet_phrase(_epithet_part("distinction"), "since",
+                            _epithet_part("occasion"))),
+        (2, _epithet_phrase(_epithet_part("figure"), "in the",
+                            _epithet_part("garment"))),
+        (2, _epithet_phrase(_epithet_part("tally"), _epithet_part("honor"))),
+        (2, _epithet_phrase(_epithet_part("contrastFirst"),
+                            _epithet_part("contrastLast"))),
+        (2, _epithet_phrase(_epithet_part("survivor"), "of", _epithet_part("ordeal"))),
+        (2, _epithet_phrase("hand that", _epithet_part("gesture"),
+                            _epithet_part("relic"))),
+    ).title_case()
+
+    def make_text(self, rng: random.Random) -> str:
+        return self._epithet.make_text(rng)
 
 
 @dataclass(frozen=True)

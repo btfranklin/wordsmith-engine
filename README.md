@@ -113,8 +113,12 @@ See [the person-name options](spec/API.md#person-name-options).
 ## Included generators
 
 - Names: `GivenName`, `Surname`, `PersonName`, `AlienName`,
-  `AncientGivenName`, `FantasyName`
+  `AncientGivenName`, `RomanEraName`, `FantasyName`
+- Arena names: `GladiatorName` pairs a Roman-era name with a procedural English epithet,
+  such as “Masclus the Last to Bow.” Use `GladiatorEpithet` for the epithet alone.
 - Titles: `LiteraryTitle`, `MovieTitle`, `AlbumTitle`, and their public variants
+- Roman geography: `RomanTownName` and `RomanRegionName` generate fictional settlement
+  and territory names from Roman naming patterns.
 - Places and groups: `TownName`, `TavernName`, `LandmarkName`,
   `OrganizationName`, `BusinessName`, `CriminalGangName`, `BandName`
 - Worlds and wildlife: `CelestialBodyName`, `CreatureName`

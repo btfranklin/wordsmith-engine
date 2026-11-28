@@ -24,6 +24,9 @@ EXPECTED_NAMES = {
     "Spell Effects.json",
     "Magical Concepts.json",
     "Operation Colors.json",
+    "Gladiator Epithet Parts.json",
+    "Roman Era Names.json",
+    "Roman Place Parts.json",
     "Seasons.json",
     "Spell Name Parts.json",
     "Operation Name Parts.json",
@@ -358,6 +361,7 @@ def main() -> None:
         "Spell Effects.json",
         "Magical Concepts.json",
         "Operation Colors.json",
+        "Roman Era Names.json",
         "Seasons.json",
     ]:
         string_list(load(name), name)
@@ -366,6 +370,23 @@ def main() -> None:
     validate_given_names()
     validate_person_name_styles()
     validate_curated_word_lists()
+    validate_named_string_lists(
+        "Roman Place Parts.json",
+        [
+            "onset", "core", "townEnding", "compoundRoot", "compoundEnding",
+            "seat", "peopleEnding", "colonyTitle", "regionEnding", "qualifier",
+        ],
+    )
+    validate_named_string_lists(
+        "Gladiator Epithet Parts.json",
+        [
+            "temper", "animal", "prize", "taker", "standing", "audience",
+            "order", "deed", "wagerVerb", "stake", "emblem", "place",
+            "material", "body", "patron", "reputation", "distinction", "occasion",
+            "figure", "garment", "tally", "honor", "contrastFirst", "contrastLast",
+            "survivor", "ordeal", "gesture", "relic",
+        ],
+    )
     validate_named_string_lists(
         "Spell Name Parts.json",
         ['spellModifiers', 'spellCommands', 'spellTargets'],

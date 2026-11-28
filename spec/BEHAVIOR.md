@@ -234,6 +234,57 @@ same seed.
 its suffix incorporates current UTC time. Both implementations preserve its
 readable prefix and uppercase base-36 time-suffix shape.
 
+### Gladiator names
+
+`RomanEraName` selects one entry uniformly from `Roman Era Names.json`.
+`GladiatorEpithet` chooses from fourteen patterns in the order below. The prize and
+taker pattern has weight 1. Each other pattern has weight 2, for a total of 27.
+Each pattern selects its two parts independently and uniformly from
+`Gladiator Epithet Parts.json`, from left to right.
+
+| First part | Link | Second part |
+| --- | --- | --- |
+| Temperament | Space | Animal |
+| Prize | Space | Taker |
+| Standing | of the | Audience |
+| Order | to | Deed |
+| “one who” followed by a wager verb | Space | Stake |
+| Emblem | of the | Place |
+| Material | No space | Body part |
+| Possessive patron | Space | Reputation |
+| Distinction | since | Occasion |
+| Figure | in the | Garment |
+| Number of times | Space | Honor or misfortune |
+| First trait ending in a comma | Space | Second trait |
+| Survivor or witness | of | Ordeal |
+| “hand that” followed by a gesture | Space | Relic |
+
+The component applies English title case to the assembled phrase.
+It uses three draws and supplies no leading article. `GladiatorName`
+renders a `RomanEraName`, then a `GladiatorEpithet` with the same random source.
+It joins the name, the literal word `the`, and the epithet with single spaces. A standalone `RomanEraName` preserves the
+spelling and case of the selected entry.
+
+### Roman towns and regions
+
+Both generators use `Roman Place Parts.json`. A stem joins one onset and
+one core without a space. Each use of a stem draws both parts anew. Each
+generator selects a pattern first and renders its parts from left to right.
+Each list choice is uniform. Preserve asset case. In the table, a plus sign
+joins adjacent parts without a space. Spaces between words remain spaces.
+
+| Town weight | Pattern | Region weight | Pattern |
+| --- | --- | --- | --- |
+| 5 | stem + townEnding | 5 | stem + regionEnding |
+| 3 | compoundRoot + compoundEnding | 4 | stem + regionEnding qualifier |
+| 3 | seat stem + peopleEnding | 2 | stem + regionEnding stem + ensis |
+| 2 | Forum stem + ii | 1 | Regio stem + ana |
+| 2 | Colonia colonyTitle stem + ensis | | |
+| 1 | Aquae stem + ianae | | |
+| 4 | stem + townEnding stem + peopleEnding | | |
+
+The names are fictional. Repeated renders can return the same name.
+
 ### Places and organizations
 
 `TavernName`, `LandmarkName`, and `OrganizationName` each select from four

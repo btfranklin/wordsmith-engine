@@ -16,6 +16,9 @@ import creatureNamePartsJson from "./assets/Creature Name Parts.json" with {
 import curatedWordListsJson from "./assets/Curated Word Lists.json" with {
   type: "json",
 };
+import gladiatorEpithetParts from "./assets/Gladiator Epithet Parts.json" with {
+  type: "json",
+};
 import magicalConcepts from "./assets/Magical Concepts.json" with { type: "json" };
 import nounData from "./assets/Nouns.json" with { type: "json" };
 import operationColors from "./assets/Operation Colors.json" with { type: "json" };
@@ -26,7 +29,7 @@ import seasons from "./assets/Seasons.json" with { type: "json" };
 import spellEffects from "./assets/Spell Effects.json" with { type: "json" };
 import verbData from "./assets/Verbs.json" with { type: "json" };
 
-import { Component } from "./core.js";
+import { Component, oneOf, weightedOneOf, ws } from "./core.js";
 import { selectArticle, selectDeterminer } from "./core-grammar.js";
 import { choose, type RandomSource } from "./random.js";
 
@@ -257,6 +260,38 @@ export class OperationColor extends OptionComponent {
 export class Season extends OptionComponent {
   constructor() {
     super(seasons);
+  }
+}
+
+function epithetPart(category: keyof typeof gladiatorEpithetParts): Component {
+  return oneOf(...gladiatorEpithetParts[category]);
+}
+
+const gladiatorEpithet = weightedOneOf(
+  [2, ws`${epithetPart("temper")} ${epithetPart("animal")}`],
+  [1, ws`${epithetPart("prize")} ${epithetPart("taker")}`],
+  [2, ws`${epithetPart("standing")} of the ${epithetPart("audience")}`],
+  [2, ws`${epithetPart("order")} to ${epithetPart("deed")}`],
+  [2, ws`one who ${epithetPart("wagerVerb")} ${epithetPart("stake")}`],
+  [2, ws`${epithetPart("emblem")} of the ${epithetPart("place")}`],
+  [2, ws`${epithetPart("material")}${epithetPart("body")}`],
+  [2, ws`${epithetPart("patron")} ${epithetPart("reputation")}`],
+  [2, ws`${epithetPart("distinction")} since ${epithetPart("occasion")}`],
+  [2, ws`${epithetPart("figure")} in the ${epithetPart("garment")}`],
+  [2, ws`${epithetPart("tally")} ${epithetPart("honor")}`],
+  [2, ws`${epithetPart("contrastFirst")} ${epithetPart("contrastLast")}`],
+  [2, ws`${epithetPart("survivor")} of ${epithetPart("ordeal")}`],
+  [2, ws`hand that ${epithetPart("gesture")} ${epithetPart("relic")}`],
+).titleCase();
+
+export class GladiatorEpithet extends Component {
+  constructor() {
+    super();
+    Object.freeze(this);
+  }
+
+  override render(rng: RandomSource): string {
+    return gladiatorEpithet.render(rng);
   }
 }
 

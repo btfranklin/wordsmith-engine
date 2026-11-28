@@ -3,8 +3,11 @@ import {
   ExoticCharacter,
   FictionalElementName,
   FictionalMineralName,
+  GladiatorEpithet,
+  GladiatorName,
   NauticalShipName,
   PersonName,
+  RomanEraName,
   seededRandom,
 } from "../dist/index.js";
 
@@ -13,6 +16,9 @@ const stream = (name: string) => seededRandom(`${worldSeed}:${name}`);
 
 const generated = [
   ["Person", new PersonName().render(stream("person-name"))],
+  ["Roman", new RomanEraName().render(stream("roman-name"))],
+  ["Gladiator", new GladiatorName().render(stream("gladiator-name"))],
+  ["Epithet", new GladiatorEpithet().render(stream("gladiator-epithet"))],
   ["Alien", new AlienName({ syllableCount: 3 }).render(stream("alien-name"))],
   ["Vessel", new NauticalShipName().render(stream("nautical-vessel"))],
   ["Element", new FictionalElementName().render(stream("element"))],

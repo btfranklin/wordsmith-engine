@@ -124,7 +124,7 @@ artifact and spell names. `OperationColor` has its own codename palette;
 ## Names
 
 Both packages export `AlienName`, `AncientGivenName`, `BinaryGender`,
-`FantasyName`, `GivenName`, `GivenNameCulture`, `PersonName`, and `Surname`.
+`FantasyName`, `GivenName`, `GivenNameCulture`, `PersonName`, `RomanEraName`, and `Surname`.
 TypeScript additionally exports the declaration-only configuration types
 `AlienNameOptions`, `AncientGivenNameOptions`, `FantasyNameOptions`,
 `GivenNameOptions`, `GivenNamePart`, `PersonNameStyle`, and
@@ -167,7 +167,16 @@ Both packages export `AlbumTitle`, `BandName`, `CriminalGangName`,
 `SimpleMovieTitle`, `TownName`, `TavernName`, `LandmarkName`,
 `OrganizationName`, `BusinessName`, `CelestialBodyName`, `CreatureName`,
 `ArtifactName`, `SpellName`, `OperationName`, `FestivalName`,
-and `UnusualLiteraryTitle`.
+`GladiatorName`, and `UnusualLiteraryTitle`.
+
+All three packages export `RomanTownName` and `RomanRegionName`.
+Both are components with no constructor arguments. Render either with the
+caller’s random source to generate a fictional Roman-style place name.
+
+All three packages expose `RomanEraName` and `GladiatorName` as components with
+no constructor arguments. Use the first for a single name. Use the second for
+a complete arena name with an English epithet. Use `GladiatorEpithet` on its own
+to build a title-cased phrase from an arena naming pattern without a leading article.
 
 `TavernName`, `LandmarkName`, `OrganizationName`, `BusinessName`,
 `CelestialBodyName`, and `CreatureName` take no constructor

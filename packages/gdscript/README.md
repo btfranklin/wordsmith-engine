@@ -21,6 +21,13 @@ Construct configurable generators with a dictionary. For example,
 name generator. Use `Wordsmith.PersonName.new().from_hash(digest)` for the
 same name across all three languages. See the [API mapping](../../spec/API.md).
 
+Use `Wordsmith.RomanTownName.new()` and `Wordsmith.RomanRegionName.new()`
+for fictional settlements and regions of the Roman world.
+
+Use `Wordsmith.RomanEraName.new()` for a single name from the Roman world.
+Use `Wordsmith.GladiatorName.new()` to add an arena epithet, as in
+“Severa the Laurel Thief.” Use `Wordsmith.GladiatorEpithet.new()` for the epithet alone.
+
 When exporting, include the add-on scripts and every JSON word list. The
 [example export preset](export_presets.cfg) includes the asset folder. Run
 `python3 packages/gdscript/check.py` from the repository root to test the API,

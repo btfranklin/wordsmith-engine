@@ -33,6 +33,38 @@ python tools/update_name_assets.py
 python tools/sync_assets.py
 ```
 
+## Roman-era arena names
+
+`assets/Roman Era Names.json` contains single names for fictional characters.
+The list draws on names from Italy and territories that came under Roman rule,
+including Britain, Gaul, Iberia, North Africa, Egypt, the Balkans, and the
+eastern Mediterranean. It includes personal names and bynames from different periods. Each entry has equal weight.
+
+Examples of the source material include Severa and Lepidina in
+[a letter from Vindolanda](https://romaninscriptionsofbritain.org/inscriptions/TabVindol291),
+Regina on [a tombstone from South Shields](https://romaninscriptionsofbritain.org/inscriptions/1065),
+and Eutyches on [a portrait from Roman Egypt](https://www.metmuseum.org/art/collection/search/547951).
+
+`assets/Gladiator Epithet Parts.json` contains the word lists for fourteen English
+epithet patterns. For example, a wager verb combines with a stake, such as
+“risked” and “the price of a mule.” An arena reputation combines a standing
+with an audience. See [the generator rules](../spec/BEHAVIOR.md#gladiator-names).
+
+## Roman place names
+
+`assets/Roman Place Parts.json` contains curated sound fragments, settlement
+terms, and grammatical endings. A vowel at the end of an onset meets a
+consonant at the start of a core. Each core ends in a consonant before a
+Latin ending. Provincial compounds have their own lists. Feminine territorial
+names take qualifiers such as *Maritima*. The town patterns supply separate
+endings for peoples, patrons, colonies, and springs.
+
+Historical models include *Noviomagus* and *Isca Dumnoniorum* in the
+[index of Latin site names](https://romaninscriptionsofbritain.org/sites/latin-name).
+*Pannonia Superior* and *Hispania Tarraconensis* illustrate provincial names
+in the [Pleiades gazetteer](https://pleiades.stoa.org/indexes/published?b_start%3Aint=5260).
+The parts generate fictional names and can also produce real names by chance.
+
 ## Person name styles
 
 `assets/Person Name Styles.json` contains the ordered tables for varied

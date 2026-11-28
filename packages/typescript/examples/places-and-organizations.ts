@@ -1,11 +1,19 @@
 import {
   LandmarkName,
   OrganizationName,
+  RomanRegionName,
+  RomanTownName,
   seededRandom,
   TavernName,
 } from "../dist/index.js";
 
-for (const Generator of [TavernName, LandmarkName, OrganizationName]) {
+for (const Generator of [
+  TavernName,
+  LandmarkName,
+  OrganizationName,
+  RomanTownName,
+  RomanRegionName,
+]) {
   const rng = seededRandom(5343);
   const generator = new Generator();
   console.log(`${Generator.name}:`);

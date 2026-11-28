@@ -45,6 +45,12 @@ package when durable replay includes non-English host case conversion.
 natural features and ruins, and guilds, orders, and societies. Each takes no
 constructor arguments and composes with the other components.
 
+Use `RomanTownName` and `RomanRegionName`
+for fictional settlements and regions of the Roman world.
+
+Use `RomanEraName` for a single name from the Roman world. Use `GladiatorName`
+to include an arena epithet, as in “Severa the Laurel Thief.” Use `GladiatorEpithet` for the epithet alone.
+
 `BusinessName`, `CelestialBodyName`, and `CreatureName` use the same component
 interface to create fictional company, celestial body, and creature names.
 They also take no constructor arguments and use the caller-owned random source.

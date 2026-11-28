@@ -3349,6 +3349,355 @@
       ],
       "expected": "McDonald's Borrowed Veil",
       "expectedDraws": 4
+    },
+    {
+      "name": "roman-era-name-last",
+      "intent": "Select the last standalone name.",
+      "generator": "RomanEraName",
+      "fractions": [
+        0.999
+      ],
+      "expected": "Herakleides",
+      "expectedDraws": 1
+    },
+    {
+      "name": "gladiator-epithet-animal",
+      "intent": "Select the animal pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.0,
+        0,
+        0
+      ],
+      "expected": "Patient Hound",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-prize",
+      "intent": "Select the prize pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.07407407407407407,
+        0,
+        0
+      ],
+      "expected": "Laurel Thief",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-audience",
+      "intent": "Select the audience pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.1111111111111111,
+        0,
+        0
+      ],
+      "expected": "Favorite of the Upper Benches",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-deed",
+      "intent": "Select the deed pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.18518518518518517,
+        0,
+        0
+      ],
+      "expected": "Last to Bow",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-wager",
+      "intent": "Select the wager pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.25925925925925924,
+        0,
+        0
+      ],
+      "expected": "One Who Risked the Bath Money",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-place",
+      "intent": "Select the place pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.3333333333333333,
+        0,
+        0
+      ],
+      "expected": "Hammer of the Salt Road",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-mixed",
+      "intent": "Select the last animal with the first temperament.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0,
+        0,
+        0.999
+      ],
+      "expected": "Patient Sparrow",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-independent-choices",
+      "intent": "Select the name, pattern, emblem, and place in order.",
+      "generator": "GladiatorName",
+      "fractions": [
+        0.999,
+        0.37037037037037035,
+        0.999,
+        0
+      ],
+      "expected": "Herakleides the Blade of the Salt Road",
+      "expectedDraws": 4
+    },
+    {
+      "name": "gladiator-epithet-material",
+      "intent": "Select the material pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.4074074074074074,
+        0,
+        0
+      ],
+      "expected": "Ironjaw",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-patron",
+      "intent": "Select the patron pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.48148148148148145,
+        0,
+        0
+      ],
+      "expected": "Herald\u2019s Second Choice",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-distinction",
+      "intent": "Select the distinction pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.5555555555555556,
+        0,
+        0
+      ],
+      "expected": "Unbeaten Since the Spring Floods",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-figure",
+      "intent": "Select the figure pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.6296296296296297,
+        0,
+        0
+      ],
+      "expected": "Stranger in the Borrowed Helmet",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-tally",
+      "intent": "Select the tally pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.7037037037037037,
+        0,
+        0
+      ],
+      "expected": "Twice Crowned",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-contrastFirst",
+      "intent": "Select the contrastFirst pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.7777777777777778,
+        0,
+        0
+      ],
+      "expected": "Quick to Laugh, Long on Memory",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-survivor",
+      "intent": "Select the survivor pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.8518518518518519,
+        0,
+        0
+      ],
+      "expected": "Sole Witness of the Winter Games",
+      "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-epithet-gesture",
+      "intent": "Select the gesture pattern and render its two parts.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.9259259259259259,
+        0,
+        0
+      ],
+      "expected": "Hand That Returned the Fallen Standard",
+      "expectedDraws": 3
+    },
+    {
+      "name": "roman-town-simple",
+      "intent": "Render the simple pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.0,
+        0,
+        0,
+        0
+      ],
+      "expected": "Valerum",
+      "expectedDraws": 4
+    },
+    {
+      "name": "roman-town-compound",
+      "intent": "Render the compound pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.25,
+        0,
+        0
+      ],
+      "expected": "Camulodunum",
+      "expectedDraws": 3
+    },
+    {
+      "name": "roman-town-people",
+      "intent": "Render the people pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": "Venta Valerorum",
+      "expectedDraws": 5
+    },
+    {
+      "name": "roman-town-patron",
+      "intent": "Render the patron pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.55,
+        0,
+        0
+      ],
+      "expected": "Forum Valerii",
+      "expectedDraws": 3
+    },
+    {
+      "name": "roman-town-colony",
+      "intent": "Render the colony pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.65,
+        0,
+        0,
+        0
+      ],
+      "expected": "Colonia Iulia Valerensis",
+      "expectedDraws": 4
+    },
+    {
+      "name": "roman-town-springs",
+      "intent": "Render the springs pattern.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.75,
+        0,
+        0
+      ],
+      "expected": "Aquae Valerianae",
+      "expectedDraws": 3
+    },
+    {
+      "name": "roman-town-named-people",
+      "intent": "Draw independent stems for the town and its people.",
+      "generator": "RomanTownName",
+      "fractions": [
+        0.8,
+        0,
+        0,
+        0,
+        0.999,
+        0.999,
+        0.999
+      ],
+      "expected": "Valerum Unoratum",
+      "expectedDraws": 7
+    },
+    {
+      "name": "roman-region-territory",
+      "intent": "Render the territory pattern.",
+      "generator": "RomanRegionName",
+      "fractions": [
+        0.0,
+        0,
+        0,
+        0
+      ],
+      "expected": "Valeria",
+      "expectedDraws": 4
+    },
+    {
+      "name": "roman-region-qualified",
+      "intent": "Render the qualified pattern.",
+      "generator": "RomanRegionName",
+      "fractions": [
+        0.4166666666666667,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": "Valeria Superior",
+      "expectedDraws": 5
+    },
+    {
+      "name": "roman-region-seat",
+      "intent": "Render the seat pattern.",
+      "generator": "RomanRegionName",
+      "fractions": [
+        0.75,
+        0,
+        0,
+        0,
+        0.999,
+        0.999
+      ],
+      "expected": "Valeria Unorensis",
+      "expectedDraws": 6
+    },
+    {
+      "name": "roman-region-district",
+      "intent": "Render the district pattern.",
+      "generator": "RomanRegionName",
+      "fractions": [
+        0.9166666666666666,
+        0,
+        0
+      ],
+      "expected": "Regio Valerana",
+      "expectedDraws": 3
     }
   ]
 }

@@ -42,6 +42,11 @@ class Surname extends Core.Component:
 		return Core.choose(rng, Core.asset("Common Surnames"))
 
 
+class RomanEraName extends Core.Component:
+	func render(rng) -> String:
+		return Core.choose(rng, Core.asset("Roman Era Names"))
+
+
 @abstract class SyntheticName extends Core.Component:
 	var _count := 0
 	var _allow_hyphen := true

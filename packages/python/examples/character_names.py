@@ -12,7 +12,10 @@ from wordsmith import (
     FantasyName,
     GivenName,
     GivenNameCulture,
+    GladiatorEpithet,
+    GladiatorName,
     PersonName,
+    RomanEraName,
     Surname,
 )
 
@@ -58,6 +61,18 @@ def main() -> None:
     print("\nFantasy names:")
     for _ in range(5):
         print(FantasyName(syllable_count=4)(rng))
+
+    print("\nRoman-era names:")
+    for _ in range(5):
+        print(RomanEraName()(rng))
+
+    print("\nGladiator names:")
+    for _ in range(5):
+        print(GladiatorName()(rng))
+
+    print("\nGladiator epithets:")
+    for _ in range(5):
+        print(GladiatorEpithet()(rng))
 
 
 if __name__ == "__main__":

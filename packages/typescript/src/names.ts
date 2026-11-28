@@ -3,6 +3,7 @@ import givenNamesJson from "./assets/Given Names.json" with { type: "json" };
 import personNameStylesJson from "./assets/Person Name Styles.json" with {
   type: "json",
 };
+import romanEraNames from "./assets/Roman Era Names.json" with { type: "json" };
 import syntheticNamePartsJson from "./assets/Synthetic Name Parts.json" with {
   type: "json",
 };
@@ -115,6 +116,17 @@ export class Surname extends Component {
 
   override render(rng: RandomSource): string {
     return choose(rng, surnames);
+  }
+}
+
+export class RomanEraName extends Component {
+  constructor() {
+    super();
+    Object.freeze(this);
+  }
+
+  override render(rng: RandomSource): string {
+    return choose(rng, romanEraNames);
   }
 }
 
