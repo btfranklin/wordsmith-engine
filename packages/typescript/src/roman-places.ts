@@ -1,6 +1,5 @@
-import romanPlaceParts from "../assets/Roman Place Parts.json" with { type: "json" };
-import { oneOf, type RandomSource, weightedOneOf, ws } from "../core.js";
-import { StatelessComponent } from "./support.js";
+import romanPlaceParts from "./assets/Roman Place Parts.json" with { type: "json" };
+import { Component, oneOf, type RandomSource, weightedOneOf, ws } from "./core.js";
 
 function part(category: keyof typeof romanPlaceParts) {
   return oneOf(...romanPlaceParts[category]);
@@ -28,14 +27,24 @@ const romanRegionName = weightedOneOf(
   [1, ws`Regio ${stem}ana`],
 );
 
-export class RomanTownName extends StatelessComponent {
-  render(rng: RandomSource): string {
+export class RomanTownName extends Component {
+  constructor() {
+    super();
+    Object.freeze(this);
+  }
+
+  override render(rng: RandomSource): string {
     return romanTownName.render(rng);
   }
 }
 
-export class RomanRegionName extends StatelessComponent {
-  render(rng: RandomSource): string {
+export class RomanRegionName extends Component {
+  constructor() {
+    super();
+    Object.freeze(this);
+  }
+
+  override render(rng: RandomSource): string {
     return romanRegionName.render(rng);
   }
 }

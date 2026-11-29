@@ -384,7 +384,7 @@ def main() -> None:
             "order", "deed", "wagerVerb", "stake", "emblem", "place",
             "material", "body", "patron", "reputation", "distinction", "occasion",
             "figure", "garment", "tally", "honor", "contrastFirst", "contrastLast",
-            "survivor", "ordeal", "gesture", "relic",
+            "survivor", "ordeal", "gesture", "relic", "contestRole", "contest",
         ],
     )
     validate_named_string_lists(

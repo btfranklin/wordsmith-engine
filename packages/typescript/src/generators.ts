@@ -39,4 +39,4 @@ export {
   OrganizationName,
   TavernName,
 } from "./generators/places-organizations.js";
-export { RomanRegionName, RomanTownName } from "./generators/roman-places.js";
+export { RomanRegionName, RomanTownName } from "./roman-places.js";

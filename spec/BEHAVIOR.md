@@ -237,10 +237,11 @@ readable prefix and uppercase base-36 time-suffix shape.
 ### Gladiator names
 
 `RomanEraName` selects one entry uniformly from `Roman Era Names.json`.
-`GladiatorEpithet` chooses from fourteen patterns in the order below. The prize and
-taker pattern has weight 1. Each other pattern has weight 2, for a total of 27.
-Each pattern selects its two parts independently and uniformly from
-`Gladiator Epithet Parts.json`, from left to right.
+`GladiatorEpithet` chooses from seventeen patterns in the order below.
+The prize and taker pattern has weight 1. The emblem and town pattern and
+the figure and region pattern each have weight 3. All other patterns have
+weight 2. The total weight is 35. Render the parts from left to right.
+Draw each English part uniformly from `Gladiator Epithet Parts.json`.
 
 | First part | Link | Second part |
 | --- | --- | --- |
@@ -258,9 +259,14 @@ Each pattern selects its two parts independently and uniformly from
 | First trait ending in a comma | Space | Second trait |
 | Survivor or witness | of | Ordeal |
 | “hand that” followed by a gesture | Space | Relic |
+| Emblem | of | `RomanTownName` |
+| Figure | from | `RomanRegionName` |
+| Contest reputation followed by “of the” and a contest | at | `RomanTownName` |
 
 The component applies English title case to the assembled phrase.
-It uses three draws and supplies no leading article. `GladiatorName`
+The first fourteen patterns use three draws. The last three pass the caller’s
+random source to the indicated place generator after drawing the English parts.
+The epithet has no leading article. `GladiatorName`
 renders a `RomanEraName`, then a `GladiatorEpithet` with the same random source.
 It joins the name, the literal word `the`, and the epithet with single spaces. A standalone `RomanEraName` preserves the
 spelling and case of the selected entry.

@@ -115,7 +115,7 @@ See [the person-name options](spec/API.md#person-name-options).
 - Names: `GivenName`, `Surname`, `PersonName`, `AlienName`,
   `AncientGivenName`, `RomanEraName`, `FantasyName`
 - Arena names: `GladiatorName` pairs a Roman-era name with a procedural English epithet,
-  such as “Masclus the Last to Bow.” Use `GladiatorEpithet` for the epithet alone.
+  such as “Masclus the Last to Bow.” Some epithets name a town or region. Use `GladiatorEpithet` for the epithet alone.
 - Titles: `LiteraryTitle`, `MovieTitle`, `AlbumTitle`, and their public variants
 - Roman geography: `RomanTownName` and `RomanRegionName` generate fictional settlement
   and territory names from Roman naming patterns.

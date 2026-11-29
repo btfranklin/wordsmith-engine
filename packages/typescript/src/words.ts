@@ -32,6 +32,7 @@ import verbData from "./assets/Verbs.json" with { type: "json" };
 import { Component, oneOf, weightedOneOf, ws } from "./core.js";
 import { selectArticle, selectDeterminer } from "./core-grammar.js";
 import { choose, type RandomSource } from "./random.js";
+import { RomanRegionName, RomanTownName } from "./roman-places.js";
 
 export const NounForm = Object.freeze({
   singular: "singular",
@@ -282,6 +283,12 @@ const gladiatorEpithet = weightedOneOf(
   [2, ws`${epithetPart("contrastFirst")} ${epithetPart("contrastLast")}`],
   [2, ws`${epithetPart("survivor")} of ${epithetPart("ordeal")}`],
   [2, ws`hand that ${epithetPart("gesture")} ${epithetPart("relic")}`],
+  [3, ws`${epithetPart("emblem")} of ${new RomanTownName()}`],
+  [3, ws`${epithetPart("figure")} from ${new RomanRegionName()}`],
+  [
+    2,
+    ws`${epithetPart("contestRole")} of the ${epithetPart("contest")} at ${new RomanTownName()}`,
+  ],
 ).titleCase();
 
 export class GladiatorEpithet extends Component {

@@ -3377,7 +3377,7 @@
       "intent": "Select the prize pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.07407407407407407,
+        0.05714285714285714,
         0,
         0
       ],
@@ -3389,7 +3389,7 @@
       "intent": "Select the audience pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.1111111111111111,
+        0.08571428571428572,
         0,
         0
       ],
@@ -3401,7 +3401,7 @@
       "intent": "Select the deed pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.18518518518518517,
+        0.14285714285714285,
         0,
         0
       ],
@@ -3413,7 +3413,7 @@
       "intent": "Select the wager pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.25925925925925924,
+        0.2,
         0,
         0
       ],
@@ -3425,7 +3425,7 @@
       "intent": "Select the place pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.3333333333333333,
+        0.2571428571428571,
         0,
         0
       ],
@@ -3437,7 +3437,7 @@
       "intent": "Select the last animal with the first temperament.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0,
+        0.0,
         0,
         0.999
       ],
@@ -3450,7 +3450,7 @@
       "generator": "GladiatorName",
       "fractions": [
         0.999,
-        0.37037037037037035,
+        0.2857142857142857,
         0.999,
         0
       ],
@@ -3462,7 +3462,7 @@
       "intent": "Select the material pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.4074074074074074,
+        0.3142857142857143,
         0,
         0
       ],
@@ -3474,7 +3474,7 @@
       "intent": "Select the patron pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.48148148148148145,
+        0.37142857142857144,
         0,
         0
       ],
@@ -3486,7 +3486,7 @@
       "intent": "Select the distinction pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.5555555555555556,
+        0.42857142857142855,
         0,
         0
       ],
@@ -3498,7 +3498,7 @@
       "intent": "Select the figure pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.6296296296296297,
+        0.4857142857142857,
         0,
         0
       ],
@@ -3510,7 +3510,7 @@
       "intent": "Select the tally pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.7037037037037037,
+        0.5428571428571428,
         0,
         0
       ],
@@ -3522,7 +3522,7 @@
       "intent": "Select the contrastFirst pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.7777777777777778,
+        0.6,
         0,
         0
       ],
@@ -3534,7 +3534,7 @@
       "intent": "Select the survivor pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.8518518518518519,
+        0.6571428571428571,
         0,
         0
       ],
@@ -3546,7 +3546,7 @@
       "intent": "Select the gesture pattern and render its two parts.",
       "generator": "GladiatorEpithet",
       "fractions": [
-        0.9259259259259259,
+        0.7142857142857143,
         0,
         0
       ],
@@ -3698,6 +3698,53 @@
       ],
       "expected": "Regio Valerana",
       "expectedDraws": 3
+    },
+    {
+      "name": "gladiator-emblem-town",
+      "intent": "Render a multiword place through the emblem-town pattern.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.7714285714285715,
+        0,
+        0.65,
+        0,
+        0,
+        0
+      ],
+      "expected": "Hammer of Colonia Iulia Valerensis",
+      "expectedDraws": 6
+    },
+    {
+      "name": "gladiator-origin-region",
+      "intent": "Render a multiword place through the origin-region pattern.",
+      "generator": "GladiatorName",
+      "fractions": [
+        0,
+        0.8571428571428571,
+        0,
+        0.4166666666666667,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": "Flamma the Stranger From Valeria Superior",
+      "expectedDraws": 8
+    },
+    {
+      "name": "gladiator-record-town",
+      "intent": "Render a multiword place through the record-town pattern.",
+      "generator": "GladiatorEpithet",
+      "fractions": [
+        0.9428571428571428,
+        0,
+        0,
+        0.75,
+        0,
+        0
+      ],
+      "expected": "Victor of the Winter Games at Aquae Valerianae",
+      "expectedDraws": 6
     }
   ]
 }

@@ -329,5 +329,24 @@
     "the wooden sword",
     "the cracked oar",
     "the silver scales"
+  ],
+  "contestRole": [
+    "victor",
+    "darling",
+    "last hope",
+    "disgrace",
+    "surprise",
+    "sole survivor"
+  ],
+  "contest": [
+    "winter games",
+    "torchlit bout",
+    "harvest games",
+    "opening bout",
+    "seven bouts",
+    "festival games",
+    "final bout",
+    "new year games",
+    "noonday contest"
   ]
 }

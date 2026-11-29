@@ -45,10 +45,10 @@ Examples of the source material include Severa and Lepidina in
 Regina on [a tombstone from South Shields](https://romaninscriptionsofbritain.org/inscriptions/1065),
 and Eutyches on [a portrait from Roman Egypt](https://www.metmuseum.org/art/collection/search/547951).
 
-`assets/Gladiator Epithet Parts.json` contains the word lists for fourteen English
-epithet patterns. For example, a wager verb combines with a stake, such as
+`assets/Gladiator Epithet Parts.json` contains the English parts used in gladiator epithets. For example, a wager verb combines with a stake, such as
 “risked” and “the price of a mule.” An arena reputation combines a standing
-with an audience. See [the generator rules](../spec/BEHAVIOR.md#gladiator-names).
+with an audience. Three patterns call a Roman place generator to supply
+a town or region. See [the generator rules](../spec/BEHAVIOR.md#gladiator-names).
 
 ## Roman place names
 

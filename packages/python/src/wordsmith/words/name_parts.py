@@ -8,6 +8,7 @@ from typing import ClassVar, Literal
 
 from wordsmith.core import Component, one_of, text, weighted_one_of
 from wordsmith.core.components import ComponentLike
+from wordsmith.names.roman_place_names import RomanRegionName, RomanTownName
 from wordsmith.util import load_json
 
 _PLACE_PARTS: dict[str, list[str]] = load_json("Place and Organization Parts.json")
@@ -205,6 +206,15 @@ class GladiatorEpithet(Component):
         (2, _epithet_phrase(_epithet_part("survivor"), "of", _epithet_part("ordeal"))),
         (2, _epithet_phrase("hand that", _epithet_part("gesture"),
                             _epithet_part("relic"))),
+        (3, _epithet_phrase(_epithet_part("emblem"), "of", RomanTownName())),
+        (3, _epithet_phrase(_epithet_part("figure"), "from", RomanRegionName())),
+        (
+            2,
+            _epithet_phrase(
+                _epithet_part("contestRole"), "of the", _epithet_part("contest"),
+                "at", RomanTownName()
+            ),
+        ),
     ).title_case()
 
     def make_text(self, rng: random.Random) -> str:

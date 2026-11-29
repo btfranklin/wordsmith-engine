@@ -102,31 +102,6 @@ class GuildTrade extends Vocabulary:
 		super("Place and Organization Parts", "tradesPlural")
 
 
-class GladiatorEpithet extends Core.Component:
-	var _epithet := Core.weighted_one_of([
-		[2, Core.join([_part("temper"), _part("animal")], " ")],
-		[1, Core.join([_part("prize"), _part("taker")], " ")],
-		[2, Core.join([_part("standing"), "of the", _part("audience")], " ")],
-		[2, Core.join([_part("order"), "to", _part("deed")], " ")],
-		[2, Core.join(["one who", _part("wagerVerb"), _part("stake")], " ")],
-		[2, Core.join([_part("emblem"), "of the", _part("place")], " ")],
-		[2, Core.concat([_part("material"), _part("body")])],
-		[2, Core.join([_part("patron"), _part("reputation")], " ")],
-		[2, Core.join([_part("distinction"), "since", _part("occasion")], " ")],
-		[2, Core.join([_part("figure"), "in the", _part("garment")], " ")],
-		[2, Core.join([_part("tally"), _part("honor")], " ")],
-		[2, Core.join([_part("contrastFirst"), _part("contrastLast")], " ")],
-		[2, Core.join([_part("survivor"), "of", _part("ordeal")], " ")],
-		[2, Core.join(["hand that", _part("gesture"), _part("relic")], " ")],
-	]).title_case()
-
-	static func _part(key: String) -> Vocabulary:
-		return Vocabulary.new("Gladiator Epithet Parts", key)
-
-	func render(rng) -> String:
-		return _epithet.render(rng)
-
-
 class BusinessTrade extends Vocabulary:
 	func _init() -> void:
 		super("Business Name Parts", "trades")
