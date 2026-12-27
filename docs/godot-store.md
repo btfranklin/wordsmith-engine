@@ -1,8 +1,9 @@
 # Godot Asset Store release
 
 Use the **Wordsmith Engine** listing under B.T. Franklin's publisher account.
-Select **Addon**, the MIT license, and free distribution. Set the supported
-engine range to 4.7 through 4.7.x. Use the 16:9 thumbnail in
+Select **Addon**, the MIT license, and free distribution. Set the minimum
+Godot version to **4.7**. Leave the maximum at **None** unless a confirmed
+incompatibility requires an upper limit. Use the 16:9 thumbnail in
 [the Store media directory](../packages/gdscript/store/thumbnail.jpg).
 
 ## Listing text

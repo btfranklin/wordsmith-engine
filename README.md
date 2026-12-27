@@ -39,7 +39,8 @@ const callSign = ws`WS-${new Noun()}`;
 console.log(callSign.render(rng));
 ```
 
-Godot 4.7.x installs from the release ZIP. See the [Godot package guide](packages/gdscript/README.md).
+For Godot 4.7 or later, install the add-on from the release ZIP. See the
+[Godot package guide](packages/gdscript/README.md).
 
 ## Composition
 

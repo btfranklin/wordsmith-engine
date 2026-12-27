@@ -1,6 +1,6 @@
 # Wordsmith Engine for Godot
 
-Generate English names and text in Godot 4.7.x. Download the Godot ZIP from the
+Generate English names and text in Godot 4.7 or later. Download the Godot ZIP from the
 [project releases](https://github.com/btfranklin/wordsmith-engine/releases).
 Extract its `addons/wordsmith_engine/` folder into the root of your game.
 Godot registers the `Wordsmith` class when it imports the project.
